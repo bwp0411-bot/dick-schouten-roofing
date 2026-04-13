@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dick Schouten Roofing & Siding | Webster NY</title>
+<meta name="description" content="Premium roofing contractor in Webster NY. Roofing, siding, repairs, and more. Call 585-872-3365.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+:root{
+  --ink:#0d1117;
+  --paper:#f5f0e8;
+  --gold:#c8922a;
+  --gold-lt:#e8b84b;
+  --slate:#1e2a3a;
+  --muted:#6b7280;
+  --red:#c0392b;
+}
+
+html{scroll-behavior:smooth}
+
+body{
+  font-family:'DM Sans',sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  overflow-x:hidden;
+}
+
+/* NAV */
+nav{
+  position:fixed;
+  top:0;left:0;right:0;
+  z-index:100;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 40px;
+  background:rgba(13,17,23,0.97);
+  backdrop-filter:blur(8px);
+}
+
+.nav-logo{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:22px;
+  letter-spacing:3px;
+  color:var(--gold);
+  text-decoration:none;
+}
+
+.nav-links{
+  display:flex;
+  gap:32px;
+  list-style:none;
+}
+
+.nav-links a{
+  color:#aaa;
+  text-decoration:none;
+  font-size:13px;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+  transition:color 0.2s;
+}
+
+.nav-links a:hover{color:var(--gold)}
+
+.nav-cta{
+  background:var(--gold);
+  color:var(--ink) !important;
+  padding:8px 20px;
+  border-radius:4px;
+  font-weight:500 !important;
+}
+
+.nav-cta:hover{background:var(--gold-lt) !important;color:var(--ink) !important}
+
+/* HAMBURGER */
+.hamburger{
+  display:none;
+  flex-direction:column;
+  gap:5px;
+  cursor:pointer;
+  background:none;
+  border:none;
+  padding:4px;
+}
+.hamburger span{display:block;width:24px;height:2px;background:#fff;transition:0.3s}
+
+/* HERO */
+.hero{
+  min-height:100vh;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  background:var(--slate);
+  overflow:hidden;
+}
+
+.hero-left{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  padding:120px 60px 80px;
+}
+
+.hero-eyebrow{
+  font-size:12px;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  color:var(--gold);
+  margin-bottom:16px;
+}
+
+.hero h1{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:clamp(56px,7vw,96px);
+  line-height:0.95;
+  color:#fff;
+  margin-bottom:24px;
+}
+
+.hero h1 em{
+  color:var(--gold);
+  font-style:normal;
+}
+
+.hero-sub{
+  color:#9ca3af;
+  font-size:17px;
+  line-height:1.7;
+  max-width:420px;
+  margin-bottom:40px;
+}
+
+.hero-btns{
+  display:flex;
+  gap:14px;
+  flex-wrap:wrap;
+}
+
+.btn-primary{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  background:var(--gold);
+  color:var(--ink);
+  padding:14px 28px;
+  border-radius:6px;
+  font-weight:500;
+  text-decoration:none;
+  font-size:15px;
+  transition:background 0.2s, transform 0.15s;
+}
+.btn-primary:hover{background:var(--gold-lt);transform:translateY(-2px)}
+
+.btn-ghost{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  border:1.5px solid rgba(255,255,255,0.2);
+  color:#fff;
+  padding:14px 28px;
+  border-radius:6px;
+  font-weight:400;
+  text-decoration:none;
+  font-size:15px;
+  transition:border-color 0.2s, transform 0.15s;
+}
+.btn-ghost:hover{border-color:rgba(255,255,255,0.5);transform:translateY(-2px)}
+
+.hero-right{
+  position:relative;
+  overflow:hidden;
+}
+
+.hero-right img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  opacity:0.6;
+}
+
+.hero-right::after{
+  content:'';
+  position:absolute;
+  inset:0;
+  background:linear-gradient(to right, var(--slate) 0%, transparent 40%);
+}
+
+/* TRUST BAR */
+.trust{
+  background:var(--gold);
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:0;
+  overflow:hidden;
+}
+
+.trust-item{
+  padding:14px 32px;
+  font-size:13px;
+  font-weight:500;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  color:var(--ink);
+  display:flex;
+  align-items:center;
+  gap:8px;
+  border-right:1px solid rgba(0,0,0,0.12);
+}
+
+.trust-item:last-child{border-right:none}
+
+/* SECTION BASE */
+section{padding:100px 40px}
+
+.section-label{
+  display:block;
+  font-size:11px;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  color:var(--gold);
+  margin-bottom:14px;
+}
+
+.section-title{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:clamp(40px,5vw,64px);
+  line-height:1;
+  color:var(--ink);
+  margin-bottom:16px;
+}
+
+.section-sub{
+  color:var(--muted);
+  font-size:17px;
+  line-height:1.7;
+  max-width:600px;
+}
+
+/* SERVICES */
+#services{
+  background:#fff;
+}
+
+.services-inner{
+  max-width:1200px;
+  margin:0 auto;
+}
+
+.services-head{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+  align-items:end;
+  margin-bottom:64px;
+}
+
+.services-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:24px;
+}
+
+.service-card{
+  border:1px solid #e5e7eb;
+  border-radius:10px;
+  padding:32px 28px;
+  position:relative;
+  overflow:hidden;
+  transition:box-shadow 0.2s, transform 0.2s;
+  background:#fff;
+}
+
+.service-card:hover{
+  box-shadow:0 8px 32px rgba(0,0,0,0.08);
+  transform:translateY(-4px);
+}
+
+.service-card::before{
+  content:'';
+  position:absolute;
+  bottom:0;left:0;right:0;
+  height:3px;
+  background:var(--gold);
+  transform:scaleX(0);
+  transform-origin:left;
+  transition:transform 0.3s;
+}
+
+.service-card:hover::before{transform:scaleX(1)}
+
+.service-num{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:42px;
+  color:#eee;
+  line-height:1;
+  margin-bottom:16px;
+}
+
+.service-card h3{
+  font-size:20px;
+  font-weight:500;
+  margin-bottom:10px;
+}
+
+.service-card p{
+  color:var(--muted);
+  font-size:14px;
+  line-height:1.6;
+}
+
+/* GALLERY */
+#gallery{
+  background:var(--ink);
+}
+
+.gallery-inner{
+  max-width:1200px;
+  margin:0 auto;
+}
+
+#gallery .section-title{color:#fff}
+#gallery .section-sub{color:#9ca3af}
+
+.gallery-grid{
+  display:grid;
+  grid-template-columns:2fr 1fr 1fr;
+  grid-template-rows:280px 280px;
+  gap:12px;
+  margin-top:48px;
+}
+
+.gallery-item{
+  border-radius:8px;
+  overflow:hidden;
+  position:relative;
+  background:#1e2a3a;
+}
+
+.gallery-item:first-child{
+  grid-row:1/3;
+}
+
+.gallery-item img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:transform 0.5s;
+  opacity:0.75;
+}
+
+.gallery-item:hover img{
+  transform:scale(1.05);
+  opacity:0.9;
+}
+
+.gallery-label{
+  position:absolute;
+  bottom:0;left:0;right:0;
+  padding:24px 16px 14px;
+  background:linear-gradient(transparent, rgba(0,0,0,0.7));
+  color:#fff;
+  font-size:13px;
+  font-weight:500;
+  letter-spacing:0.5px;
+}
+
+.gallery-placeholder{
+  width:100%;
+  height:100%;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  color:#374151;
+  font-size:13px;
+}
+
+.gallery-placeholder svg{opacity:0.3}
+
+/* ABOUT */
+#about{
+  background:var(--paper);
+}
+
+.about-inner{
+  max-width:1200px;
+  margin:0 auto;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:80px;
+  align-items:center;
+}
+
+.about-stats{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:24px;
+  margin-top:40px;
+}
+
+.stat{
+  padding:24px;
+  border:1px solid #ddd;
+  border-radius:8px;
+  background:#fff;
+}
+
+.stat-num{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:48px;
+  color:var(--gold);
+  line-height:1;
+  margin-bottom:6px;
+}
+
+.stat-label{
+  font-size:13px;
+  color:var(--muted);
+  text-transform:uppercase;
+  letter-spacing:1px;
+}
+
+.about-img{
+  border-radius:12px;
+  overflow:hidden;
+  aspect-ratio:4/5;
+  background:#1e2a3a;
+  position:relative;
+}
+
+.about-img img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.about-badge{
+  position:absolute;
+  bottom:28px;
+  left:-20px;
+  background:var(--gold);
+  color:var(--ink);
+  padding:14px 22px;
+  border-radius:8px;
+  font-weight:500;
+  font-size:14px;
+  box-shadow:0 4px 20px rgba(0,0,0,0.2);
+}
+
+/* CAREERS */
+#careers{
+  background:#fff;
+}
+
+.careers-inner{
+  max-width:1200px;
+  margin:0 auto;
+}
+
+.careers-head{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:end;
+  margin-bottom:48px;
+  gap:40px;
+}
+
+.jobs-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:20px;
+}
+
+.job-card{
+  background:var(--paper);
+  border-radius:10px;
+  padding:28px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border:1px solid transparent;
+  transition:border-color 0.2s, transform 0.2s;
+  cursor:pointer;
+}
+
+.job-card:hover{
+  border-color:var(--gold);
+  transform:translateX(4px);
+}
+
+.job-info h3{
+  font-size:18px;
+  font-weight:500;
+  margin-bottom:6px;
+}
+
+.job-info p{
+  color:var(--muted);
+  font-size:14px;
+}
+
+.job-type{
+  font-size:12px;
+  background:rgba(200,146,42,0.12);
+  color:var(--gold);
+  padding:4px 12px;
+  border-radius:50px;
+  white-space:nowrap;
+}
+
+.job-arrow{
+  font-size:20px;
+  color:var(--gold);
+  margin-left:16px;
+}
+
+/* CONTACT */
+#contact{
+  background:var(--slate);
+}
+
+.contact-inner{
+  max-width:1000px;
+  margin:0 auto;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:80px;
+  align-items:start;
+}
+
+#contact .section-title{color:#fff}
+#contact .section-sub{color:#9ca3af;margin-bottom:40px}
+
+.contact-details{
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+  margin-top:8px;
+}
+
+.contact-item{
+  display:flex;
+  align-items:center;
+  gap:14px;
+  color:#d1d5db;
+  font-size:15px;
+}
+
+.contact-icon{
+  width:40px;
+  height:40px;
+  border-radius:8px;
+  background:rgba(200,146,42,0.15);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-shrink:0;
+  font-size:18px;
+}
+
+.form-wrap{
+  background:rgba(255,255,255,0.04);
+  border:1px solid rgba(255,255,255,0.08);
+  border-radius:14px;
+  padding:36px;
+}
+
+.form-group{
+  margin-bottom:14px;
+}
+
+.form-group label{
+  display:block;
+  font-size:12px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  color:#9ca3af;
+  margin-bottom:6px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea{
+  width:100%;
+  background:rgba(255,255,255,0.06);
+  border:1px solid rgba(255,255,255,0.1);
+  border-radius:8px;
+  padding:12px 14px;
+  color:#fff;
+  font-family:'DM Sans',sans-serif;
+  font-size:15px;
+  outline:none;
+  transition:border-color 0.2s;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder{color:#4b5563}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus{
+  border-color:var(--gold);
+}
+
+.form-group select option{background:var(--slate);color:#fff}
+
+.form-group textarea{resize:none;height:100px}
+
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+
+.form-submit{
+  width:100%;
+  padding:14px;
+  background:var(--gold);
+  color:var(--ink);
+  border:none;
+  border-radius:8px;
+  font-family:'DM Sans',sans-serif;
+  font-size:15px;
+  font-weight:500;
+  cursor:pointer;
+  margin-top:8px;
+  transition:background 0.2s, transform 0.15s;
+}
+
+.form-submit:hover{background:var(--gold-lt);transform:translateY(-2px)}
+
+/* FOOTER */
+footer{
+  background:var(--ink);
+  padding:40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:16px;
+}
+
+.footer-logo{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:20px;
+  letter-spacing:3px;
+  color:var(--gold);
+}
+
+footer p{
+  color:#4b5563;
+  font-size:13px;
+}
+
+/* FLOATING CTA */
+.float-call{
+  position:fixed;
+  bottom:24px;
+  right:24px;
+  background:var(--gold);
+  color:var(--ink);
+  padding:14px 22px;
+  border-radius:50px;
+  font-weight:500;
+  font-size:14px;
+  text-decoration:none;
+  z-index:200;
+  box-shadow:0 4px 20px rgba(200,146,42,0.4);
+  display:flex;
+  align-items:center;
+  gap:8px;
+  transition:transform 0.2s, background 0.2s;
+}
+.float-call:hover{transform:translateY(-3px);background:var(--gold-lt)}
+
+/* MOBILE NAV */
+.mobile-nav{
+  display:none;
+  position:fixed;
+  inset:0;
+  background:rgba(13,17,23,0.98);
+  z-index:99;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  gap:32px;
+}
+
+.mobile-nav a{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:36px;
+  letter-spacing:3px;
+  color:#fff;
+  text-decoration:none;
+  transition:color 0.2s;
+}
+
+.mobile-nav a:hover{color:var(--gold)}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  nav{padding:16px 20px}
+  .nav-links{display:none}
+  .hamburger{display:flex}
+
+  .hero{grid-template-columns:1fr;min-height:auto}
+  .hero-right{height:300px}
+  .hero-left{padding:100px 24px 60px}
+
+  .services-head,.services-grid{grid-template-columns:1fr}
+  .about-inner{grid-template-columns:1fr}
+  .about-img{aspect-ratio:16/9}
+  .about-badge{left:16px}
+  .careers-head,.contact-inner{grid-template-columns:1fr}
+  .gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,200px)}
+  .gallery-item:first-child{grid-row:1/2}
+  .jobs-grid{grid-template-columns:1fr}
+  .form-row{grid-template-columns:1fr}
+  section{padding:70px 20px}
+  footer{flex-direction:column;text-align:center}
+  .trust-item{padding:10px 16px;font-size:12px}
+}
+
+/* ANIMATE IN */
+.reveal{
+  opacity:0;
+  transform:translateY(30px);
+  transition:opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.visible{
+  opacity:1;
+  transform:translateY(0);
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#home" class="nav-logo">Dick Schouten Roofing</a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#careers">Careers</a></li>
+    <li><a href="#contact" class="nav-cta">Get a Quote</a></li>
+  </ul>
+  <button class="hamburger" onclick="toggleMobileNav()" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="#home" onclick="closeMobileNav()">Home</a>
+  <a href="#services" onclick="closeMobileNav()">Services</a>
+  <a href="#gallery" onclick="closeMobileNav()">Gallery</a>
+  <a href="#about" onclick="closeMobileNav()">About</a>
+  <a href="#careers" onclick="closeMobileNav()">Careers</a>
+  <a href="#contact" onclick="closeMobileNav()">Contact</a>
+</div>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-left">
+    <span class="hero-eyebrow">Webster, NY · Since 1980</span>
+    <h1>Elite<br>Roofing <em>&</em><br>Siding</h1>
+    <p class="hero-sub">Webster NY's trusted roofing contractor. Premium materials, expert installation, and work that lasts decades.</p>
+    <div class="hero-btns">
+      <a href="#contact" class="btn-primary">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        Free Consultation
+      </a>
+      <a href="tel:5858723365" class="btn-ghost">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.16 6.16l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 17z"/></svg>
+        585-872-3365
+      </a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80" alt="Roofing work">
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust">
+  <div class="trust-item">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+    Licensed & Insured
+  </div>
+  <div class="trust-item">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+    Fast Response
+  </div>
+  <div class="trust-item">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+    Premium Materials
+  </div>
+  <div class="trust-item">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+    Webster NY Experts
+  </div>
+  <div class="trust-item">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+    Free Estimates
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="services-inner">
+    <div class="services-head reveal">
+      <div>
+        <span class="section-label">What We Do</span>
+        <h2 class="section-title">Roofing &<br>Siding Services</h2>
+      </div>
+      <p class="section-sub">High-quality roofing and siding built for durability and protection against Western New York weather.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-num">01</div>
+        <h3>Roof Repair</h3>
+        <p>Leak detection and targeted repairs to stop damage fast. We diagnose and fix the source, not just the symptoms.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-num">02</div>
+        <h3>Roof Replacement</h3>
+        <p>Full tear-off and replacement with premium shingle systems built for decades of performance.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-num">03</div>
+        <h3>Siding Installation</h3>
+        <p>Transform your home's exterior with durable, beautiful siding that adds curb appeal and weather protection.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="gallery-inner">
+    <div class="reveal">
+      <span class="section-label">Our Work</span>
+      <h2 class="section-title">Recent Projects</h2>
+      <p class="section-sub">Real roofing and siding projects completed across Webster and the Rochester area.</p>
+    </div>
+    <div class="gallery-grid reveal">
+
+      <!-- Replace src with your real images -->
+      <div class="gallery-item">
+        <div class="gallery-placeholder">
+          <svg width="32" height="32" fill="none" stroke="#fff" stroke-width="1.5" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          <span style="color:#4b5563;font-size:12px">Add your photo</span>
+        </div>
+        <div class="gallery-label">Full Roof Replacement</div>
+      </div>
+
+      <div class="gallery-item">
+        <div class="gallery-placeholder">
+          <svg width="32" height="32" fill="none" stroke="#fff" stroke-width="1.5" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          <span style="color:#4b5563;font-size:12px">Add your photo</span>
+        </div>
+        <div class="gallery-label">Shingle Installation</div>
+      </div>
+
+      <div class="gallery-item">
+        <div class="gallery-placeholder">
+          <svg width="32" height="32" fill="none" stroke="#fff" stroke-width="1.5" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          <span style="color:#4b5563;font-size:12px">Add your photo</span>
+        </div>
+        <div class="gallery-label">Roof Tear-Off</div>
+      </div>
+
+      <div class="gallery-item">
+        <div class="gallery-placeholder">
+          <svg width="32" height="32" fill="none" stroke="#fff" stroke-width="1.5" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          <span style="color:#4b5563;font-size:12px">Add your photo</span>
+        </div>
+        <div class="gallery-label">Siding Install</div>
+      </div>
+
+      <div class="gallery-item">
+        <div class="gallery-placeholder">
+          <svg width="32" height="32" fill="none" stroke="#fff" stroke-width="1.5" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          <span style="color:#4b5563;font-size:12px">Add your photo</span>
+        </div>
+        <div class="gallery-label">Repair Work</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-inner">
+    <div>
+      <span class="section-label reveal">About Us</span>
+      <h2 class="section-title reveal">Webster's<br>Roofing Experts</h2>
+      <p class="section-sub reveal">Serving homeowners across the Webster and Rochester area, we bring decades of hands-on experience to every job. No subcontractors — just our own skilled crew, showing up on time and doing it right.</p>
+      <div class="about-stats reveal">
+        <div class="stat">
+          <div class="stat-num">40+</div>
+          <div class="stat-label">Years in Business</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">500+</div>
+          <div class="stat-label">Projects Completed</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">100%</div>
+          <div class="stat-label">Licensed & Insured</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">5★</div>
+          <div class="stat-label">Customer Rating</div>
+        </div>
+      </div>
+    </div>
+    <div class="about-img reveal">
+      <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80" alt="Roofing crew at work">
+      <div class="about-badge">Locally Owned & Operated</div>
+    </div>
+  </div>
+</section>
+
+<!-- CAREERS -->
+<section id="careers">
+  <div class="careers-inner">
+    <div class="careers-head reveal">
+      <div>
+        <span class="section-label">Join the Team</span>
+        <h2 class="section-title">Careers</h2>
+      </div>
+      <p class="section-sub">Join a growing roofing team in Webster NY. We offer competitive pay, real training, and steady year-round work.</p>
+    </div>
+    <div class="jobs-grid reveal">
+      <div class="job-card" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+        <div class="job-info">
+          <h3>Apprentice Roofer</h3>
+          <p>Learn roofing skills from experienced tradespeople</p>
+        </div>
+        <span class="job-type">Entry Level</span>
+        <span class="job-arrow">→</span>
+      </div>
+      <div class="job-card" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+        <div class="job-info">
+          <h3>Roofer</h3>
+          <p>Install, repair, and maintain roofing systems</p>
+        </div>
+        <span class="job-type">Experienced</span>
+        <span class="job-arrow">→</span>
+      </div>
+      <div class="job-card" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+        <div class="job-info">
+          <h3>Foreman</h3>
+          <p>Lead job sites and manage installation crews</p>
+        </div>
+        <span class="job-type">Senior</span>
+        <span class="job-arrow">→</span>
+      </div>
+      <div class="job-card" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+        <div class="job-info">
+          <h3>Siding Technician</h3>
+          <p>Install and repair exterior siding systems</p>
+        </div>
+        <span class="job-type">Skilled Trade</span>
+        <span class="job-arrow">→</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-inner">
+    <div class="reveal">
+      <span class="section-label">Get In Touch</span>
+      <h2 class="section-title">Request a<br>Free Quote</h2>
+      <p class="section-sub">Fill out the form and we'll get back to you within one business day.</p>
+      <div class="contact-details">
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <span>1200 Harris Rd, Webster NY 14580</span>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <a href="tel:5858723365" style="color:#d1d5db;text-decoration:none">585-872-3365</a>
+        </div>
+      </div>
+    </div>
+    <div class="form-wrap reveal">
+      <form action="https://formspree.io/f/xwvakenk" method="POST">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Name</label>
+            <input name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label>Phone</label>
+            <input name="phone" type="tel" placeholder="585-000-0000" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input name="email" type="email" placeholder="you@email.com">
+        </div>
+        <div class="form-group">
+          <label>Service Needed</label>
+          <select name="service">
+            <option value="">Select a service…</option>
+            <option>Roof Repair</option>
+            <option>Roof Replacement</option>
+            <option>Siding Installation</option>
+            <option>General Inquiry</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Project Details</label>
+          <textarea name="message" placeholder="Describe your project or what you need…"></textarea>
+        </div>
+        <button type="submit" class="form-submit">Send Request →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">Dick Schouten Roofing</div>
+  <p>1200 Harris Rd, Webster NY · 585-872-3365</p>
+  <p style="color:#374151">© 2025 Dick Schouten Roofing & Siding</p>
+</footer>
+
+<a href="tel:5858723365" class="float-call">
+  <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.16 6.16l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 17z"/></svg>
+  Call Now
+</a>
+
+<script>
+function toggleMobileNav(){
+  const nav = document.getElementById('mobileNav');
+  nav.style.display = nav.style.display === 'flex' ? 'none' : 'flex';
+}
+function closeMobileNav(){
+  document.getElementById('mobileNav').style.display = 'none';
+}
+
+// Scroll reveal
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if(e.isIntersecting){
+      e.target.classList.add('visible');
+    }
+  });
+}, {threshold:0.12});
+
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
